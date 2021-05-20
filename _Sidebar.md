@@ -1,2 +1,2 @@
 * [Go](Home)
-*[DB Connectivity](Database Connections)
+* [DB Connectivity](Database Connections)
