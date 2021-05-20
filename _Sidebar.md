@@ -1,3 +1,3 @@
 * [Go](Home)
-* [DB Connectivity](DC)
+* [DB Connectivity](Database Connections)
 
